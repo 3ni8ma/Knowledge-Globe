@@ -7,11 +7,7 @@
     "build": "vite build"
   },
   "dependencies": {
-    "three": "^0.160.0",
-    "three/examples/jsm/postprocessing/EffectComposer": "^0.160.0",
-    "three/examples/jsm/postprocessing/RenderPass": "^0.160.0",
-    "three/examples/jsm/postprocessing/UnrealBloomPass": "^0.160.0",
-    "three/examples/jsm/postprocessing/OutputPass": "^0.160.0"
+    "three": "^0.160.0"
   },
   "devDependencies": {
     "vite": "^5.0.0"
